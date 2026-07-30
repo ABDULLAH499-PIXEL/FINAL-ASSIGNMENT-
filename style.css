@@ -1,0 +1,1688 @@
+/* =========================
+   PREMIUM MOTION EFFECT
+========================= */
+
+
+/* Card Entrance */
+
+form{
+
+    animation: slideDown .9s ease;
+
+}
+
+
+@keyframes slideDown{
+
+    0%{
+
+        opacity:0;
+
+        transform:translateY(-60px);
+
+    }
+
+
+    100%{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+/* Input Smooth Focus */
+
+input,
+select{
+
+    transition:all .35s ease;
+
+}
+
+
+input:focus,
+select:focus{
+
+    transform:scale(1.03);
+
+}
+
+
+
+
+
+/* Button Shine Effect */
+
+
+button[type="submit"]{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+button[type="submit"]::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(255,255,255,.25);
+
+    transition:.5s;
+
+}
+
+
+
+button[type="submit"]:hover::before{
+
+    left:100%;
+
+}
+
+
+
+
+
+/* Table Row Animation */
+
+
+tbody tr{
+
+    animation:fadeSlide .6s ease forwards;
+
+}
+
+
+
+@keyframes fadeSlide{
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(40px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+
+
+
+
+/* Table Hover */
+
+
+tbody tr{
+
+    transition:.3s;
+
+}
+
+
+
+tbody tr:hover{
+
+    transform:scale(1.02);
+
+}
+
+
+
+
+
+/* Action Buttons */
+
+
+td button{
+
+    transition:.3s;
+
+}
+
+
+
+td button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 8px 15px rgba(0,0,0,.25);
+
+}
+
+
+
+
+
+/* Search Animation */
+
+
+#search:focus{
+
+    animation:searchPulse .8s infinite alternate;
+
+}
+
+
+
+@keyframes searchPulse{
+
+
+    from{
+
+        box-shadow:0 0 5px #0284c7;
+
+    }
+
+
+    to{
+
+        box-shadow:0 0 18px #0284c7;
+
+    }
+
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",Arial,sans-serif;
+}
+
+
+body{
+
+    background:#e0f2fe;
+
+    padding:30px;
+
+    transition:.4s;
+
+}
+
+
+
+/* Heading */
+
+h1{
+
+    text-align:center;
+
+    color:#075985;
+
+    font-size:38px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+
+/* Dark Button */
+
+#darkBtn{
+
+    display:block;
+
+    margin:0 auto 25px;
+
+    padding:12px 28px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#0c4a6e;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+/* Form */
+
+form{
+
+    width:750px;
+
+    margin:auto;
+
+    padding:35px;
+
+    background:white;
+
+    border-radius:25px;
+
+    border:1px solid #bae6fd;
+
+    box-shadow:0 20px 40px rgba(7,89,133,.18);
+
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:18px;
+
+}
+
+
+
+
+
+/* Inputs */
+
+input,
+select{
+
+    padding:14px;
+
+    border-radius:12px;
+
+    border:2px solid #bae6fd;
+
+    background:#f0f9ff;
+
+    font-size:15px;
+
+}
+
+
+
+input:focus,
+select:focus{
+
+    outline:none;
+
+    border-color:#0284c7;
+
+    box-shadow:0 0 12px #0284c755;
+
+}
+
+
+
+
+
+/* Add Button */
+
+button[type="submit"]{
+
+    grid-column:1/3;
+
+    width:180px;
+
+    margin:auto;
+
+    padding:13px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(
+        135deg,
+        #0284c7,
+        #0369a1
+    );
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+
+
+
+
+/* Search */
+
+#search{
+
+    grid-column:1/3;
+
+}
+
+
+
+
+
+/* Table */
+
+table{
+
+    width:90%;
+
+    margin:40px auto;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 40px rgba(7,89,133,.18);
+
+}
+
+
+
+th{
+
+    background:#075985;
+
+    color:white;
+
+    padding:16px;
+
+}
+
+
+
+td{
+
+    padding:14px;
+
+    text-align:center;
+
+    border-bottom:1px solid #bae6fd;
+
+}
+
+
+
+tr:hover{
+
+    background:#e0f2fe;
+
+}
+
+
+
+
+
+/* Buttons */
+
+
+td button{
+
+    padding:8px 15px;
+
+    border:none;
+
+    border-radius:8px;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+
+
+td button:first-child{
+
+    background:#0284c7;
+
+}
+
+
+
+td button:last-child{
+
+    background:#ef4444;
+
+}
+
+
+
+
+
+
+/* DARK MODE */
+
+
+.dark{
+
+    background:#082f49;
+
+}
+
+
+
+.dark h1{
+
+    color:#7dd3fc;
+
+}
+
+
+
+.dark form{
+
+    background:#0f172a;
+
+    border-color:#0369a1;
+
+}
+
+
+
+.dark input,
+.dark select{
+
+    background:#1e293b;
+
+    color:white;
+
+    border-color:#334155;
+
+}
+
+
+
+.dark table{
+
+    background:#0f172a;
+
+    color:white;
+
+}
+
+
+
+.dark td{
+
+    border-color:#334155;
+
+}
+
+
+
+.dark tr:hover{
+
+    background:#1e293b;
+
+}
+
+
+
+
+
+
+/* Responsive */
+
+@media(max-width:750px){
+
+    form{
+
+        width:100%;
+
+    }
+
+}
+
+
+
+@media(max-width:600px){
+
+    form{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+    button[type="submit"],
+    #search{
+
+        grid-column:1;
+
+    }
+
+
+    table{
+
+        width:100%;
+
+        font-size:12px;
+
+    }
+
+}/* =========================
+   ADVANCED UI ANIMATIONS
+========================= */
+
+
+/* Form Floating Animation */
+
+form{
+
+    animation:floatCard 3s ease-in-out infinite;
+
+}
+
+
+
+@keyframes floatCard{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+
+/* Heading Glow */
+
+
+h1{
+
+    animation:glowText 2s ease-in-out infinite alternate;
+
+}
+
+
+
+@keyframes glowText{
+
+    from{
+
+        text-shadow:0 0 5px #0284c7;
+
+    }
+
+    to{
+
+        text-shadow:0 0 20px #0284c7;
+
+    }
+
+}
+
+
+
+
+
+
+
+/* Input Slide Animation */
+
+
+input,
+select{
+
+    animation:inputShow .6s ease;
+
+}
+
+
+
+@keyframes inputShow{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(-30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+
+
+
+
+
+
+/* Add Button Bounce */
+
+
+button[type="submit"]{
+
+    animation:buttonMove 2s infinite;
+
+}
+
+
+
+@keyframes buttonMove{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+
+    50%{
+
+        transform:translateY(-5px);
+
+    }
+
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+
+/* Table Appear */
+
+
+table{
+
+    animation:tableZoom 1s ease;
+
+}
+
+
+
+@keyframes tableZoom{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.7);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+
+
+
+
+/* Delete/Edit Hover */
+
+
+td button:hover{
+
+    animation:buttonShake .3s;
+
+}
+
+
+
+@keyframes buttonShake{
+
+    0%{
+
+        transform:rotate(0);
+
+    }
+
+    25%{
+
+        transform:rotate(5deg);
+
+    }
+
+    50%{
+
+        transform:rotate(-5deg);
+
+    }
+
+    100%{
+
+        transform:rotate(0);
+
+    }
+
+}
+
+
+
+
+
+
+/* Search Loading Effect */
+
+
+#search{
+
+    transition:.4s;
+
+}
+
+
+#search:hover{
+
+    transform:scale(1.05);
+
+}/* =========================
+   ULTRA PRO ANIMATIONS
+========================= */
+
+
+/* Card Neon Border Animation */
+
+form{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+form::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-2px;
+
+    left:-2px;
+
+    right:-2px;
+
+    bottom:-2px;
+
+    background:linear-gradient(
+        45deg,
+        #0284c7,
+        transparent,
+        #0369a1,
+        transparent
+    );
+
+    background-size:300% 300%;
+
+    animation:borderMove 4s infinite;
+
+    z-index:-1;
+
+}
+
+
+
+@keyframes borderMove{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+
+
+
+
+/* Input Entry Stagger */
+
+
+input:nth-child(1){
+
+    animation-delay:.1s;
+
+}
+
+
+input:nth-child(2){
+
+    animation-delay:.2s;
+
+}
+
+
+input:nth-child(3){
+
+    animation-delay:.3s;
+
+}
+
+
+input:nth-child(4){
+
+    animation-delay:.4s;
+
+}
+
+
+input:nth-child(5){
+
+    animation-delay:.5s;
+
+}
+
+
+
+
+
+
+
+/* Button Click Effect */
+
+
+button:active{
+
+    transform:scale(.9);
+
+}
+
+
+
+
+
+
+/* Table Row Zoom */
+
+
+tbody tr{
+
+    transition:.4s;
+
+}
+
+
+
+tbody tr:hover td{
+
+    transform:translateY(-3px);
+
+}
+
+
+
+
+
+/* Search Glow Animation */
+
+
+#search{
+
+    animation:searchGlow 3s infinite;
+
+}
+
+
+
+@keyframes searchGlow{
+
+    0%{
+
+        box-shadow:0 0 0 transparent;
+
+    }
+
+
+    50%{
+
+        box-shadow:0 0 20px #0284c7;
+
+    }
+
+
+    100%{
+
+        box-shadow:0 0 0 transparent;
+
+    }
+
+}
+
+
+
+
+
+
+/* Smooth Button Gradient Move */
+
+
+button[type="submit"]{
+
+    background-size:200%;
+
+    animation:buttonGradient 3s infinite;
+
+}
+
+
+
+@keyframes buttonGradient{
+
+    0%{
+
+        background-position:left;
+
+    }
+
+
+    50%{
+
+        background-position:right;
+
+    }
+
+
+    100%{
+
+        background-position:left;
+
+    }
+
+}
+
+
+
+
+
+
+
+/* Table Header Drop */
+
+
+thead{
+
+    animation:dropHeader .8s ease;
+
+}
+
+
+
+@keyframes dropHeader{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+
+/* Whole Page Smooth Hover */
+
+
+table,
+form{
+
+    will-change:transform;
+
+}/* =========================
+   PREMIUM SMOOTH MOTION UI
+========================= */
+
+
+/* Smooth Card Entry */
+
+form{
+
+    animation:cardReveal 1s cubic-bezier(.16,1,.3,1);
+
+}
+
+
+
+@keyframes cardReveal{
+
+    0%{
+
+        opacity:0;
+
+        transform:
+
+        translateY(80px)
+
+        scale(.9);
+
+        filter:blur(10px);
+
+    }
+
+
+    100%{
+
+        opacity:1;
+
+        transform:
+
+        translateY(0)
+
+        scale(1);
+
+        filter:blur(0);
+
+    }
+
+}
+
+
+
+
+
+
+/* Input Floating Label Feel */
+
+
+input,
+select{
+
+    transition:
+
+    .4s cubic-bezier(.25,.8,.25,1);
+
+}
+
+
+
+input:hover,
+select:hover{
+
+    transform:
+
+    translateX(8px);
+
+}
+
+
+
+
+
+
+/* Button Magnetic Style */
+
+
+button[type="submit"]{
+
+    transition:
+
+    .4s cubic-bezier(.25,.8,.25,1);
+
+}
+
+
+
+button[type="submit"]:hover{
+
+    transform:
+
+    translateY(-8px)
+
+    scale(1.06);
+
+    letter-spacing:1px;
+
+}
+
+
+
+
+
+
+/* Table Modern Reveal */
+
+
+table{
+
+    animation:
+
+    tableReveal 1.2s ease;
+
+}
+
+
+
+@keyframes tableReveal{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+        translateY(100px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+        translateY(0);
+
+    }
+
+}
+
+
+
+
+
+
+/* Row Hover Lift */
+
+
+tbody tr{
+
+    transition:.35s;
+
+}
+
+
+
+tbody tr:hover{
+
+    transform:
+
+    translateX(12px);
+
+}
+
+
+
+
+
+/* Smooth Action Buttons */
+
+
+td button{
+
+    transition:.35s;
+
+}
+
+
+
+td button:hover{
+
+    transform:
+
+    translateY(-4px)
+
+    rotate(2deg);
+
+}
+
+
+
+
+
+
+/* Search Premium Focus */
+
+
+#search{
+
+    transition:.5s;
+
+}
+
+
+
+#search:focus{
+
+    transform:
+
+    translateY(-5px);
+
+    border-radius:25px;
+
+}
+
+
+
+
+
+
+/* Page Scroll Reveal */
+
+
+h1{
+
+    animation:
+
+    titleReveal 1s ease;
+
+}
+
+
+
+@keyframes titleReveal{
+
+    from{
+
+        opacity:0;
+
+        letter-spacing:20px;
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        letter-spacing:normal;
+
+    }
+
+}/* =========================
+   LUXURY DASHBOARD MOTION
+========================= */
+
+
+/* Page Fade + Zoom */
+
+body{
+
+    animation:pageEnter 1s ease;
+
+}
+
+
+@keyframes pageEnter{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.96);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+
+
+
+/* Form Floating Shadow */
+
+
+form{
+
+    transition:.6s ease;
+
+}
+
+
+
+form:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+    0 30px 60px rgba(0,0,0,.18);
+
+}
+
+
+
+
+
+
+/* Input Smooth Slide */
+
+
+input,
+select{
+
+    transition:
+
+    .4s cubic-bezier(.34,1.56,.64,1);
+
+}
+
+
+
+input:hover,
+select:hover{
+
+    transform:
+
+    translateY(-6px);
+
+}
+
+
+
+
+
+/* Button Press Animation */
+
+
+button[type="submit"]{
+
+    overflow:hidden;
+
+    transition:.4s;
+
+}
+
+
+
+button[type="submit"]:hover{
+
+    transform:
+
+    scale(1.08);
+
+}
+
+
+
+button[type="submit"]:active{
+
+    transform:
+
+    scale(.92);
+
+}
+
+
+
+
+
+
+
+/* Table Entry */
+
+
+table{
+
+    animation:
+
+    tableOpen .9s ease;
+
+}
+
+
+
+@keyframes tableOpen{
+
+    from{
+
+        opacity:0;
+
+        clip-path:inset(0 0 100% 0);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        clip-path:inset(0);
+
+    }
+
+}
+
+
+
+
+
+
+/* Rows Smooth Appearance */
+
+
+tbody tr{
+
+    animation:
+
+    rowAppear .6s ease both;
+
+}
+
+
+
+tbody tr:nth-child(1){
+
+    animation-delay:.1s;
+
+}
+
+
+tbody tr:nth-child(2){
+
+    animation-delay:.2s;
+
+}
+
+
+tbody tr:nth-child(3){
+
+    animation-delay:.3s;
+
+}
+
+
+
+@keyframes rowAppear{
+
+    from{
+
+        opacity:0;
+
+        transform:
+
+        translateY(30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:
+
+        translateY(0);
+
+    }
+
+}
+
+
+
+
+
+
+/* Header Premium Motion */
+
+
+th{
+
+    transition:.4s;
+
+}
+
+
+
+th:hover{
+
+    letter-spacing:2px;
+
+}
+
+
+
+
+
+
+/* Search Bar Expansion */
+
+
+#search{
+
+    transition:.5s cubic-bezier(.68,-0.55,.27,1.55);
+
+}
+
+
+
+#search:hover{
+
+    transform:scale(1.03);
+
+}
+
+
+
+#search:focus{
+
+    transform:
+
+    scale(1.08);
+
+}
+
+
+
+
+
+
+/* Action Button Smooth Rotation */
+
+
+td button{
+
+    transition:.35s;
+
+}
+
+
+
+td button:hover{
+
+    transform:
+
+    rotate(-5deg)
+
+    translateY(-5px);
+
+}
